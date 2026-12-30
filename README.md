@@ -33,4 +33,13 @@ dora-week/
 └── README.md
 
 
+## Sample Output
+
+```text
+deploys per week: 11.0
+lead time (median): 60.0 min
+change failure rate: 18.2%
+recovery time (median): 60.0 min
+
+
 
